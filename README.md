@@ -90,6 +90,14 @@ Two people can work in the same action on two devices at once, on different anim
 Rodex is developed on a Samsung Galaxy Tab A11+ and a Windows laptop. It is written in C++ with
 Qt 6.
 
+## Interested in piloting Rodex?
+
+Rodex is in beta. We are looking for pilot labs that would like to use it for their own surgery or
+colony records once it can be shared, and tell us what works and what does not. If your lab is
+interested, or you would like to help build Rodex, open an
+[issue](https://github.com/griffiths-dan/RODEX/issues) on this repository and say which species and
+procedures you work with. We will reply when the license is settled.
+
 ## Questions
 
 Open an [issue](https://github.com/griffiths-dan/RODEX/issues) on this repository.
