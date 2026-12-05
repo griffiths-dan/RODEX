@@ -43,18 +43,28 @@ anything in this repository.
 These are from the Windows build of version 1.8.55, running on demo data. The tablet app is
 built from the same code and has the same pages.
 
-An experiment with one cohort open. Each button is an action and shows how many animals have a
-sheet for it; the cages of the cohort are listed below.
+Experiments. An experiment with one cohort open: each button is an action and shows how many
+animals have a sheet for it, and the cages of the cohort are listed below.
 
 ![An experiment page with a cohort, its actions and its cages](screenshots/experiment.png)
 
-A tissue harvest sheet. The tabs across the top are the animals of the cohort by tail number.
+Colony. A breeding cage opened to show its animals, with the alert that applies to each.
 
-![A tissue harvest sheet for one animal](screenshots/tissue-harvest.png)
+![A colony page with one breeding cage open](screenshots/colony.png)
 
-An animal's page in the colony registry.
+FPI surgery. The tabs across the top are the animals of the cohort by tail number. The sheet
+records the pre-surgical observation, induction and surgery anesthesia, baseline weight and the
+craniectomy.
 
-![The registry page of one animal](screenshots/animal.png)
+![An FPI surgery sheet for one animal](screenshots/fpi-surgery.png)
+
+FPI injury.
+
+![An FPI injury sheet for one animal](screenshots/fpi-injury.png)
+
+Weight drop injury.
+
+![A weight drop injury sheet for one animal](screenshots/weight-drop.png)
 
 ## How a lab works with it
 
