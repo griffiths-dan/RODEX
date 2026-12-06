@@ -11,13 +11,12 @@ University of Michigan and will upload both once we have it.
 
 ## Why we built it
 
-Our lab kept its animal records on paper. Handwritten records are hard to search, compare across
-animals or share, and typing them into a spreadsheet takes time and can introduce transcription
-errors. Gaps become visible when data are combined: when the preclinical TBI Common Data Element
-working groups brought together legacy water maze data from five studies, 35% of the values were
-missing [1].
+Handwritten records are hard to search, compare across animals or share, and typing them into a
+spreadsheet takes time and can introduce transcription errors. Gaps become visible when data are
+combined. When the preclinical TBI Common Data Element working groups brought together legacy water
+maze data from five studies, 35% of the values were missing [1].
 
-Rodex works on the problem at the bench. Every lab that uses it records the same Common Data
+Rodex addresses this problem at the bench. Every lab that uses it records the same Common Data
 Element fields in the same format, and Rodex prompts for any value still missing before a page is
 submitted.
 
@@ -65,9 +64,9 @@ chooses to export them.
 
 We built Rodex to support our research and would like to share it with the neurotrauma research
 community to help standardize how data are collected. We are looking for pilot labs to use it once
-it can be shared, and their feedback will guide its development. If your lab is
-interested, open an [issue](https://github.com/griffiths-dan/RODEX/issues) on this repository and
-we will reply once we have approval.
+it can be shared. If your lab is interested, open an
+[issue](https://github.com/griffiths-dan/RODEX/issues) on this repository and we will reply once we
+have approval. Your feedback will guide its development.
 
 ## Reference
 
